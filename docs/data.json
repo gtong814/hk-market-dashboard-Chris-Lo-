@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 05:39 HKT",
+  "updated_at": "2026-12-01 06:22 HKT",
   "hsi": {
     "close": 22694.77,
     "chg_pts": 467.89,
@@ -8288,88 +8288,88 @@
   "breadth": [
     {
       "name": "大盤綜合",
-      "ma20": 0.0,
-      "ma50": 0.0,
-      "ma100": 0.0,
-      "ma200": 0.0,
+      "ma20": 20.7,
+      "ma50": 51.7,
+      "ma100": 44.8,
+      "ma200": 41.4,
       "count": 29
     },
     {
       "name": "科技",
-      "ma20": 0.0,
-      "ma50": 0.0,
+      "ma20": 16.7,
+      "ma50": 16.7,
       "ma100": 0.0,
       "ma200": 0.0,
       "count": 6
     },
     {
       "name": "金融",
-      "ma20": 0.0,
-      "ma50": 0.0,
-      "ma100": 0.0,
-      "ma200": 0.0,
+      "ma20": 16.7,
+      "ma50": 66.7,
+      "ma100": 50.0,
+      "ma200": 33.3,
       "count": 6
     },
     {
       "name": "地產",
-      "ma20": 0.0,
-      "ma50": 0.0,
-      "ma100": 0.0,
-      "ma200": 0.0,
+      "ma20": 33.3,
+      "ma50": 66.7,
+      "ma100": 50.0,
+      "ma200": 50.0,
       "count": 6
     },
     {
       "name": "公用事業",
       "ma20": 0.0,
-      "ma50": 0.0,
-      "ma100": 0.0,
-      "ma200": 0.0,
+      "ma50": 80.0,
+      "ma100": 100.0,
+      "ma200": 100.0,
       "count": 5
     },
     {
       "name": "工商業",
-      "ma20": 0.0,
-      "ma50": 0.0,
-      "ma100": 0.0,
-      "ma200": 0.0,
+      "ma20": 33.3,
+      "ma50": 33.3,
+      "ma100": 33.3,
+      "ma200": 33.3,
       "count": 6
     }
   ],
   "rotation": [
     {
       "name": "科技",
-      "status": "Lagging",
-      "chg_1d": NaN,
-      "chg_5d": NaN,
-      "chg_20d": NaN
+      "status": "Improving",
+      "chg_1d": 0.4,
+      "chg_5d": 3.62,
+      "chg_20d": -6.77
     },
     {
       "name": "金融",
-      "status": "Lagging",
-      "chg_1d": NaN,
-      "chg_5d": NaN,
-      "chg_20d": NaN
+      "status": "Leading",
+      "chg_1d": 1.22,
+      "chg_5d": 2.15,
+      "chg_20d": 0.38
     },
     {
       "name": "地產",
-      "status": "Lagging",
-      "chg_1d": NaN,
-      "chg_5d": NaN,
-      "chg_20d": NaN
+      "status": "Leading",
+      "chg_1d": 1.9,
+      "chg_5d": 1.07,
+      "chg_20d": 0.54
     },
     {
       "name": "公用事業",
-      "status": "Lagging",
-      "chg_1d": NaN,
-      "chg_5d": NaN,
-      "chg_20d": NaN
+      "status": "Weakening",
+      "chg_1d": -0.4,
+      "chg_5d": -1.7,
+      "chg_20d": 0.51
     },
     {
       "name": "工商業",
-      "status": "Lagging",
-      "chg_1d": NaN,
-      "chg_5d": NaN,
-      "chg_20d": NaN
+      "status": "Improving",
+      "chg_1d": 1.16,
+      "chg_5d": 0.35,
+      "chg_20d": -3.99
     }
   ]
 }
