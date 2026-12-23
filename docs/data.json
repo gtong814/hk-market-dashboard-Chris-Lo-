@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23 00:39 HKT",
+  "updated_at": "2026-12-23 23:58 HKT",
   "hsi": {
-    "close": 22214.8,
-    "chg_pts": 208.16,
-    "chg_pct": 0.95,
+    "close": 22593.49,
+    "chg_pts": 378.69,
+    "chg_pct": 1.7,
     "candles": [
       {
         "time": "2024-12-23",
@@ -3441,6 +3441,13 @@
         "high": 22242.07,
         "low": 22037.53,
         "close": 22214.8
+      },
+      {
+        "time": "2026-12-23",
+        "open": 22422.93,
+        "high": 22858.21,
+        "low": 22422.93,
+        "close": 22593.49
       }
     ],
     "ma20": [
@@ -5331,6 +5338,10 @@
       {
         "time": "2026-12-21",
         "value": 22339.63
+      },
+      {
+        "time": "2026-12-23",
+        "value": 22358.32
       }
     ],
     "ma50": [
@@ -7101,6 +7112,10 @@
       {
         "time": "2026-12-21",
         "value": 23128.0
+      },
+      {
+        "time": "2026-12-23",
+        "value": 23094.45
       }
     ],
     "ma200": [
@@ -8271,124 +8286,128 @@
       {
         "time": "2026-12-21",
         "value": 24656.65
+      },
+      {
+        "time": "2026-12-23",
+        "value": 24643.37
       }
     ]
   },
   "ma_table": [
     {
       "period": "MA 20",
-      "value": 22339.63,
-      "trend": "向下",
-      "status": "跌破均線",
-      "diff_pct": -0.56
+      "value": 22358.32,
+      "trend": "向上",
+      "status": "高於均線",
+      "diff_pct": 1.05
     },
     {
       "period": "MA 50",
-      "value": 23128.0,
+      "value": 23094.45,
       "trend": "向下",
       "status": "跌破均線",
-      "diff_pct": -3.95
+      "diff_pct": -2.17
     },
     {
       "period": "MA 100",
-      "value": 24136.91,
+      "value": 24104.0,
       "trend": "向下",
       "status": "跌破均線",
-      "diff_pct": -7.96
+      "diff_pct": -6.27
     },
     {
       "period": "MA 200",
-      "value": 24656.65,
+      "value": 24643.37,
       "trend": "向下",
       "status": "跌破均線",
-      "diff_pct": -9.9
+      "diff_pct": -8.32
     }
   ],
   "breadth": [
     {
       "name": "大盤綜合",
-      "ma20": 0.0,
-      "ma50": 0.0,
-      "ma100": 0.0,
-      "ma200": 0.0,
+      "ma20": 48.3,
+      "ma50": 37.9,
+      "ma100": 37.9,
+      "ma200": 44.8,
       "count": 29
     },
     {
       "name": "科技",
-      "ma20": 0.0,
-      "ma50": 0.0,
+      "ma20": 66.7,
+      "ma50": 33.3,
       "ma100": 0.0,
       "ma200": 0.0,
       "count": 6
     },
     {
       "name": "金融",
-      "ma20": 0.0,
-      "ma50": 0.0,
-      "ma100": 0.0,
-      "ma200": 0.0,
+      "ma20": 50.0,
+      "ma50": 50.0,
+      "ma100": 33.3,
+      "ma200": 33.3,
       "count": 6
     },
     {
       "name": "地產",
-      "ma20": 0.0,
-      "ma50": 0.0,
-      "ma100": 0.0,
-      "ma200": 0.0,
+      "ma20": 16.7,
+      "ma50": 33.3,
+      "ma100": 50.0,
+      "ma200": 50.0,
       "count": 6
     },
     {
       "name": "公用事業",
-      "ma20": 0.0,
-      "ma50": 0.0,
-      "ma100": 0.0,
-      "ma200": 0.0,
+      "ma20": 40.0,
+      "ma50": 40.0,
+      "ma100": 80.0,
+      "ma200": 100.0,
       "count": 5
     },
     {
       "name": "工商業",
-      "ma20": 0.0,
-      "ma50": 0.0,
-      "ma100": 0.0,
-      "ma200": 0.0,
+      "ma20": 66.7,
+      "ma50": 33.3,
+      "ma100": 33.3,
+      "ma200": 50.0,
       "count": 6
     }
   ],
   "rotation": [
     {
       "name": "科技",
-      "status": "Lagging",
-      "chg_1d": NaN,
-      "chg_5d": NaN,
-      "chg_20d": NaN
+      "status": "Leading",
+      "chg_1d": 2.86,
+      "chg_5d": 2.5,
+      "chg_20d": 4.72
     },
     {
       "name": "金融",
-      "status": "Lagging",
-      "chg_1d": NaN,
-      "chg_5d": NaN,
-      "chg_20d": NaN
+      "status": "Leading",
+      "chg_1d": 1.43,
+      "chg_5d": 4.0,
+      "chg_20d": 1.2
     },
     {
       "name": "地產",
-      "status": "Lagging",
-      "chg_1d": NaN,
-      "chg_5d": NaN,
-      "chg_20d": NaN
+      "status": "Leading",
+      "chg_1d": 0.79,
+      "chg_5d": 1.79,
+      "chg_20d": 1.38
     },
     {
       "name": "公用事業",
-      "status": "Lagging",
-      "chg_1d": NaN,
-      "chg_5d": NaN,
-      "chg_20d": NaN
+      "status": "Improving",
+      "chg_1d": 0.46,
+      "chg_5d": 0.83,
+      "chg_20d": -0.89
     },
     {
       "name": "工商業",
-      "status": "Lagging",
-      "chg_1d": NaN,
-      "chg_5d": NaN,
-      "chg_20d": NaN
+      "status": "Leading",
+      "chg_1d": 1.27,
+      "chg_5d": 2.64,
+      "chg_20d": 1.42
     }
   ]
 }
